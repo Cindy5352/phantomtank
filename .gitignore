@@ -1,0 +1,10 @@
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+*.egg-info/
+.idea/
+size_smoke/
+
